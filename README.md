@@ -15,13 +15,6 @@ A minimal collection of core Artificial Intelligence lab programs.
 - Git
 - GitHub
 
-🗂️ Structure
-BAD402Lab/
-├── water_jug.py
-├── astar.py
-├── ao_star.py
-├── eight_queens.py
-└── tsp.py
 
 👩‍💻 Author
 Hema Lakshitha R
